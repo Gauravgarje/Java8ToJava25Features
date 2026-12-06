@@ -1,0 +1,11 @@
+Lab : Default Methods -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/defaults/DefaultMethodsExample1.java
+
+Lab : Creating an Interface with Default/Static methods -
+https://github.com/dilipsundarraj1/java-8/tree/master/java-8/src/com/learnJava/defaults
+
+Lab : Multiple Inheritance -
+https://github.com/dilipsundarraj1/java-8/tree/master/java-8/src/com/learnJava/defaults
+
+Lab : Multiple Inheritance - Resolving Conflicts -
+https://github.com/dilipsundarraj1/java-8/tree/master/java-8/src/com/learnJava/defaults

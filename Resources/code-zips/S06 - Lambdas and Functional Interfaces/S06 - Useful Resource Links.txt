@@ -1,0 +1,36 @@
+Lab : Consumer Functional Interface - Part 1 - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/ConsumerExample.java
+
+Lab : Consumer Functional Interface - Part 2 -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/ConsumerExample.java
+
+Lab : BiConsumer Functional Interface - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/BiConsumerExample.java
+
+Lab : Predicate - Functional Interface - Part 1 - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/PredicateExample.java
+
+Lab : Predicate - Functional Interface - Part 2 - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/PredicateStudentExample.java
+
+Lab : Combining Predicate + Consumer - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/PredicateAndConsumerExample.java
+
+Lab : BiPredicate - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/PredicateAndConsumerExample.java
+
+Lab : Function - Function Interface- Part 1 - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/FunctionExample.java
+
+Lab : Function - Function Interface- Part 2 - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/FunctionExampl1.java
+
+Lab : BiFunction Functional Interface - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/BiFunctionExample.java
+
+Lab : UnaryOperaror and BinaryOperator Functional Interface - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/UnaryOperatorExample.java
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/BinaryOperatorExample.java
+
+Lab : Supplier - Functional Interface - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/functionalInterfaces/SupplierExample.java

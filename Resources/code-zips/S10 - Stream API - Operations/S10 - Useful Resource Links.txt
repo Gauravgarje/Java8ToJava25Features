@@ -1,0 +1,27 @@
+Lab : Stream Operation - distinct() , count(), sorted() - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams/StreamsFlatMapExample.java
+
+Lab : Stream Operation - Customized sort using Comparator -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams/StreamsComparatorExample.java
+
+Lab : Stream Operation - reduce() - Part 1 -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams/StreamReduceExample.java
+
+Lab : Stream Operation - reduce() - Part 2 -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams/StreamReduceExample.java
+
+Lab : Stream Operations - Map + Filter + Reduce Pattern - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams/StreamMapReduceExample.java
+
+Lab : Stream Operation - min() using reduce function -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams/StreamsMinMaxExample.java
+
+Lab : Stream Operation - limit() and skip() -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams/StreamsLimitSkipExample.java
+
+Lab : Stream Operation allMatch(), anyMatch() and noneMatch() -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams/StreamsMatchExample.java
+
+Lab : Stream Operation - findAny() and findFirst() -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams/StreamsFindAnyFirstExample.java
+

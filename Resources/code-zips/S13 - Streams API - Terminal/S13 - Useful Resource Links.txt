@@ -1,0 +1,29 @@
+Lab : joining() -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams_terminal/StreamsJoiningExample.java
+
+Lab : counting() -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams_terminal/StreamsCountingExample.java
+
+Lab : mapping() -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams_terminal/StreamsMappingExample.java
+
+Lab : minBy() , maxBy() using collect() -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams_terminal/StreamsMinByMaxyByExample.java
+
+Lab : sum() , avg() using collect() -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams_terminal/StreamsSumAvgExample.java
+
+Lab : groupingBy() - Type 1 -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams_terminal/StreamGroupingByExample.java
+
+Lab : groupingBy() - Type 2 -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams_terminal/StreamGroupingByExample.java
+
+Lab : groupingBy() - Type 3 -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams_terminal/StreamGroupingByExample.java
+
+Lab : groupingBy() - maxBy(), minBy(), collectingAndThen() - 
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams_terminal/StreamGroupingByExample.java
+
+Lab : partitioningBy() -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/streams_terminal/StreamsParitioninigByExample.java

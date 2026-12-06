@@ -1,0 +1,5 @@
+Lab : Local Variables in Lambda Expression -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/lambdas/LambdaVariable1.java
+
+Effectively Final Variables in Lambda and its advantages -
+https://github.com/dilipsundarraj1/java-8/blob/master/java-8/src/com/learnJava/lambdas/LambdaVariable2.java
