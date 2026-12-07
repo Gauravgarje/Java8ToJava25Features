@@ -10,17 +10,17 @@ public class ImperativeVsDeclarativeExample2 {
 
     public static void main(String[] args) {
 
-        List<Integer> integerList =Arrays.asList(1,2,3,4,4,5,5,6,7,7,8,9,9);
+        List<Integer> integerList = Arrays.asList(1, 2, 3, 4, 4, 5, 5, 6, 7, 7, 8, 9, 9);
 
-        //Remove the duplicates from the list.
+        // Remove the duplicates from the list.
 
         /**
          * Imperative Style
          */
         List<Integer> uniqueList = new ArrayList<>();
-        for(Integer i :integerList)
-            if(!uniqueList.contains(i)){
-            uniqueList.add(i);
+        for (Integer i : integerList)
+            if (!uniqueList.contains(i)) {
+                uniqueList.add(i);
             }
         System.out.println("unique List : " + uniqueList);
 
